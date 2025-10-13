@@ -20,7 +20,7 @@ export default function About() {
         About Me
       </div>
       <div className={styles.content}>
-        <Image src={"/about.png"} alt="Me" width={250} height={200} />
+        <Image src={"/me.png"} alt="Me" width={250} height={200} />
         <div className={styles.text_div}>
           <p>
           Hello! I am Ugyen Wangda Gyeltshen, a developer from Bhutan, currently
