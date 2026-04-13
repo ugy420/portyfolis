@@ -1,0 +1,8 @@
+.proj{
+    display: flex;
+}
+
+.topic{
+    font-family: var(--font-poppins);
+    font-size: 1.5rem;
+}

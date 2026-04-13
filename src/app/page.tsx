@@ -6,6 +6,7 @@ import About from "./Components/About";
 import Stack from "./Components/Stack"
 import Contact from "./Components/Contact";
 import Email from "./Components/Email";
+import Projects from "./Components/Projects";
 
 export default function Page() {
   return (
@@ -17,10 +18,11 @@ export default function Page() {
         <Header/>
       </header>
       <Home/>
-      <About/>
+      {/* <About/>
       <Stack/>
+      <Projects/> */}
 
-      <Contact/>
+      {/* <Contact/> */}
     </div>
   );
 }

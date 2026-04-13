@@ -16,7 +16,7 @@ export default function About() {
       <div className="title" id="about">
         <span>
           <a href="#about">#</a>
-        </span>{" "}
+        </span>
         About Me
       </div>
       <div className={styles.content}>
